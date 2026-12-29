@@ -109,20 +109,21 @@ Every target inside `storage-room/targets/<target-slug>/` moves through 4 core c
 
 ## 4. Thread Protocol (For 1,000-Thread Continuity)
 
-Because cloning happens across many targets and many separate chat threads, follow this protocol on **every session**:
+Because cloning happens across many targets and many separate cloud chat threads, **GitHub (`origin/main`) is the shared brain between threads**. Follow this protocol on **every session**:
 
-### On Thread Start (Route & Orient First)
-1. Check `storage-room/targets-index.md` to see all existing targets.
-2. **Route to the active `<target-slug>`:**
+### On Thread Start (Sync, Route & Orient First)
+1. **Sync with GitHub first:** If resuming an existing/older thread (or before making edits), run `git pull --rebase` (when the working tree is clean) so you never work off stale files. *(Brand-new cloud threads already clone the latest `origin/main`.)*
+2. Check `storage-room/targets-index.md` to see all existing targets.
+3. **Route to the active `<target-slug>`:**
    - If Alvian names a new target, scaffold it first with `bash storage-room/tools/new-target.sh <target-slug> "<Target Name>"` and register it in `storage-room/targets-index.md`.
    - If Alvian refers to an existing target, load **only that target's** files (don't pollute context with unrelated targets).
    - If unclear which target this thread is about and multiple active targets exist, ask Alvian which target we're working on.
-3. For the active `<target-slug>`, read:
+4. For the active `<target-slug>`, read:
    - `storage-room/targets/<target-slug>/contexts/01-what-to-clone.md`
    - `storage-room/targets/<target-slug>/contexts/04-stage-roadmap.md`
    - `storage-room/targets/<target-slug>/contexts/constraints-and-learnings.md`
    - The top entry in `production-room/<target-slug>/production-log.md`
-4. Read `02-references-and-goal.md`, `03-breakdown.md`, or specific files in `references/` / `stages/` as needed for today's task.
+5. Read `02-references-and-goal.md`, `03-breakdown.md`, or specific files in `references/` / `stages/` as needed for today's task.
 
 ### During Work (Produce + Challenge Constraints)
 - Keep all active build work inside `production-room/<target-slug>/stages/stage-XX-<name>/`.
@@ -131,8 +132,8 @@ Because cloning happens across many targets and many separate chat threads, foll
   - *What is the most ambitious yet testable next move to break that constraint?*
 - Never hardcode or commit secrets, API keys, or tokens anywhere in the repo. Document connector auth methods in `storage-room/connectors/`, and keep credentials in environment variables or secret managers.
 
-### On Thread End (Handoff Cleanly)
-Before finishing meaningful work in a thread:
+### On Task / Thread End (Handoff & Push to GitHub)
+After completing any meaningful task that creates or edits repo files (skip on pure Q&A turns, or when Alvian says *"draft only"* / *"don't push"*):
 1. Update changed context files in `storage-room/targets/<target-slug>/contexts/`.
 2. Update `storage-room/targets-index.md` if the target's stage, status, or #1 constraint changed.
 3. Prepend a concise entry to `production-room/<target-slug>/production-log.md` (and a 1-line summary in `production-room/factory-log.md`) covering:
@@ -140,3 +141,8 @@ Before finishing meaningful work in a thread:
    - Current stage status
    - **Current #1 Constraint & Exact Next Move** for the next chat thread.
 4. If a universal insight applies beyond this one target, add it to `storage-room/factory-learnings.md`.
+5. **Sync the factory brain to GitHub (`origin/main`)** so the next fresh chat thread wakes up 100% up to date:
+   - Verify no secrets/credentials and no oversized files (>50 MB) are included; stage only intended files.
+   - Run `git pull --rebase` if remote has newer commits from a parallel thread.
+   - Commit with a clear message (e.g. `<target-slug>: <what moved forward>`) and run `git push origin main`.
+
