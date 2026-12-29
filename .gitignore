@@ -1,0 +1,26 @@
+# Environment & secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Common build/runtime caches
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+tmp/
+*.log
