@@ -9,9 +9,11 @@
 
 ## Active & Queued Targets
 
-| Target Slug | Target Name | Category | Status | Current Stage | Current #1 Constraint | Storage Vault | Production Bay |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| _example-slug_ | _Replace when first target is added_ | _Company / Method / Business Model / Ads / App / Offering_ | `Template` | `Stage 0` | _Waiting for first target_ | `storage-room/targets/_template/` | `production-room/` |
+> **Focus Cap:** Keep at most **1–2 targets** with `Weekly Focus = Active` (`weekly-action-plan.md` live) at any time so founder bandwidth concentrates on breaking real #1 constraints.
+
+| Target Slug | Target Name | Category | Status | Weekly Focus | Current Stage | Current #1 Constraint | Storage Vault | Production Bay |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| `berkshire-hathaway` | Berkshire Hathaway, Warren Buffett & Charlie Munger (for Karnivall) | Company / Business Model / Method | `In Production` | `Active (#1)` | `Stage 01` | Build Karnivall Owner's Manual v1.0, Unified IDR+USD Look-Through Owner Earnings & Float Ledger, and 4-Channel Hurdle Matrix (`stage-01-owners-manual-and-ledger/`) | `storage-room/targets/berkshire-hathaway/` | `production-room/berkshire-hathaway/` |
 
 ## Status Legend
 - `Intake` — Collecting `01-what-to-clone.md` and `02-references-and-goal.md`

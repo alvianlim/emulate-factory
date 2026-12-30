@@ -1,9 +1,24 @@
-# emulate-factory
+# emulate-factory (`# "JUST CLONE"`)
 
-A 3-layer **multi-target Emulate / Clone / Reverse-Engineering Factory** designed to let Alvian and AI agents reverse-engineer and re-create **many things**—companies, methods, business models, ads, apps, offerings, and more—incrementally across 1,000 chat threads.
+A 3-layer **multi-target Emulate / Clone / Reverse-Engineering Factory** powering **Karnivall — an Agentic Cloning Company (Company Factory)** that builds businesses, companies, and assets across 1,000 chat threads.
 
-> **1 Project = Clone MANY Things**
-> **1,000 Chat Threads = The Cloning Progress**
+> **`# "JUST CLONE"`** → Method to use Agentic AI → Karnivall builds businesses & companies by cloning / emulating / reverse engineering.
+> **Be Ambitious! + What's the Constraint Agent**
+> **1 Project = Clone MANY Things** | **1,000 Chat Threads = The Cloning Progress**
+
+## The Main Prompt
+
+Start any new clone with one clear trigger:
+
+> **`"I want to clone [THIS] because..."`**
+
+## The 5-Step `TO CLONE =` Formula
+
+1. **Find Winning** — Ads, Methods, Apps, Companies, Products.
+2. **Break It Down** — Reverse-engineer the real mechanisms & economics.
+3. **Re-create It Near 1:1** — Capture what actually makes the winner work before tinkering.
+4. **Launch, Testing, Improve, Learning** — Ship fast into reality and log real feedback.
+5. **Make Better Version** — Evolve past the original once the Near 1:1 core is proven.
 
 ## 3-Layer Architecture
 
@@ -19,7 +34,15 @@ A 3-layer **multi-target Emulate / Clone / Reverse-Engineering Factory** designe
 1. **What to Clone?** — Define the target, ambition, and *"Clone Successfully!"* criteria.
 2. **References / What the Goal Looks Like** — Gather raw proof (YouTube, books, posts, results) and lock down what winning concretely looks like.
 3. **Break It Down** — Reverse-engineer how the target actually works and expose the active #1 constraint.
-4. **Re-create in Stages** — Build step-by-step in `production-room/<target-slug>/stages/` until **Clone Successfully!**
+4. **Re-create in Stages (`Launch, Testing, Improving`)** — Climb the staircase in `production-room/<target-slug>/stages/` through real launch → test → improve cycles until **`Clone Successfully!`**.
+
+## Weekly Execution & Compounding Loop (`HASIL AKHIR-NYA` Engine)
+
+Every active target (capped at **1–2 active weekly plans** at a time) drives Step 4 up the staircase through a weekly loop:
+
+1. **Weekly Action Plan Step-by-Step** (`production-room/<target-slug>/weekly-action-plan.md`) — ≤ 3–5 constraint-busting actions per week (with daily/fast sprints inside the week for rapid-cycle targets like ads, apps, or offers).
+2. **Log of Progress, Learning, etc.** (`production-room/<target-slug>/production-log.md`) — Real launch outcomes, test data, learnings, and dead ends.
+3. **Improve the Action → Re-create in Stages (`Launch, Testing, Improving`) FAST** — Weekly/sprint review + **What's the Constraint Agent** audit that upgrades execution speed and next actions (not just plans) until **`Clone Successfully!`**.
 
 ## Spinning Up a New Target
 

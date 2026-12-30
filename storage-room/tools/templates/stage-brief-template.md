@@ -15,14 +15,22 @@ _(What single bottleneck does completing this stage unlock?)_
 - Breakdown components: _(from `03-breakdown.md`)_
 - Tools / Connectors used:
 
-## 4. Planned Outputs (Inside This Folder)
+## 4. Launch, Testing, Improving Cycle (Inside This Stage)
+
+> Every stage must touch reality—don't stop at static drafts. Run fast `Launch → Testing → Improving` iterations until exit criteria pass.
+
+| Iteration | Launch (What Shipped / Went Live) | Testing (Metric / Signal Observed) | Improving (What Changed Next) |
+| :--- | :--- | :--- | :--- |
+| `v1` | _Smallest real slice launched_ | _Real test result vs. `02-references-and-goal.md`_ | _Concrete upgrade for `v2`_ |
+
+## 5. Planned Outputs (Inside This Folder)
 - [ ] `<file or deliverable 1>`
 - [ ] `<file or deliverable 2>`
 
-## 5. Exit Criteria (Pass / Fail)
+## 6. Exit Criteria (Pass / Fail)
 - [ ] _Objective check 1 (verified against `02-references-and-goal.md`)_
 - [ ] _Objective check 2_
 
-## 6. Result & Promotion
+## 7. Result & Promotion
 - **Passed Date:** _(YYYY-MM-DD)_
 - **Promoted to `production-room/<target-slug>/deliverables/`:** _(paths)_

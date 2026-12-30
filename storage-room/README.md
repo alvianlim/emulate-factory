@@ -5,6 +5,7 @@ Every target gets isolated contexts and goal-references under `targets/<target-s
 
 ## Shelves
 
+- [`founder-context.md`](founder-context.md) — Cross-factory profile of Alvian & Karnivall (assets, portfolio economics, unfair edges, constraints).
 - [`targets-index.md`](targets-index.md) — Master Registry of every target in the factory (active, queued, cloned successfully, paused).
 - [`factory-learnings.md`](factory-learnings.md) — Cross-target patterns, reusable mechanics, and global dead ends.
 - [`targets/`](targets/README.md) — Per-target vaults (`targets/<target-slug>/contexts/` + `targets/<target-slug>/references/`), stamped out from `targets/_template/`.

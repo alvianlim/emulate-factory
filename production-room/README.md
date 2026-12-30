@@ -10,15 +10,17 @@ production-room/
 ├── README.md                  # You are here
 ├── factory-log.md             # High-level cross-target pulse (newest session on top)
 └── <target-slug>/             # Created via: bash storage-room/tools/new-target.sh <target-slug> "<Name>"
-    ├── production-log.md      # Thread-by-thread progress, stage status & handoff for THIS target
-    ├── stages/                # Active staged builds (stage-01-<slug>/, stage-02-<slug>/, ...)
-    └── deliverables/          # Proven, stage-passed winning outputs ready to ship or deploy
+    ├── weekly-action-plan.md  # Step-by-step Weekly Action Plan + Plan-Upgrade loop (<= 3-5 actions/wk)
+    ├── production-log.md      # Log of progress, learning, test results & thread handoffs for THIS target
+    ├── stages/                # Active staged builds running (Launch -> Testing -> Improving)
+    └── deliverables/          # Proven, stage-passed winning outputs -> "Clone Successfully!"
 ```
 
 ## Studio Floor Rules
 
 1. **Pull context from `storage-room/targets/<target-slug>/`; build inside `production-room/<target-slug>/`.**
 2. **Never mix two targets in the same studio bay.** Each target keeps its own `stages/`, `deliverables/`, and `production-log.md`.
-3. **One folder per staircase step.** Put active drafts, code, prototypes, and tests inside `stages/stage-XX-<slug>/`.
-4. **Promote only what passes.** Move an artifact into `deliverables/` only after it passes its stage exit criteria.
-5. **Always leave a clean handoff.** Update the target's `production-log.md` and add a 1-line pulse entry to `factory-log.md`.
+3. **One folder per staircase step—and run `(Launch, Testing, Improving)`.** Put active builds, launches, tests, and iterations inside `stages/stage-XX-<slug>/`. Don't stop at paper plans; test against reality early.
+4. **Run the Weekly Execution Loop (Max 1–2 Active Targets).** Drive active targets with `weekly-action-plan.md` (≤ 3–5 constraint-attacking steps/week) → `production-log.md` (progress & learnings) → **Improve the Action → Re-create in Stages (`Launch, Testing, Improving`) FAST**. Fast-cycle clones (ads, apps, offers) run daily `Launch → Test → Improve` sprints inside the weekly plan.
+5. **Promote only what passes.** Move an artifact into `deliverables/` only after it passes its stage exit criteria—**`Clone Successfully!`** is the real finish line, not writing plans.
+6. **Always leave a clean handoff.** Update `weekly-action-plan.md`, prepend to `production-log.md`, and add a 1-line pulse entry to `factory-log.md`.
